@@ -1,7 +1,7 @@
 ## Guía básica del uso de Git
 ### Contenido
 * [Links de interes](Links-de-interes)
-* [Inicio en Git](git01.md)
+* [Inicio en Git](Inicio-en-Git)
 * [Commits](git02.md)
 * [Ramas](git03.md)
 * [Tags](git04.md)
